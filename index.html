@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>HZM — Presencia Digital</title>
+    <meta name="description"
+        content="Diseño web, automatización con inteligencia artificial y estrategia digital para hacer crecer tu negocio. [HZM]">
+
+    <!-- Prefetch fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Canvas Background for Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#inicio" class="logo-link" aria-label="HZM Inicio">
+                <span class="logo-brackets">[</span><span class="logo-text">hzm</span><span
+                    class="logo-brackets">]</span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio" data-i18n="nav.start">[ Inicio ]</a></li>
+                    <li><a href="#servicios" data-i18n="nav.services">[ Servicios ]</a></li>
+                    <li><a href="#proceso" data-i18n="nav.process">[ Proceso ]</a></li>
+                    <li><a href="#cotizador" data-i18n="nav.configurator">[ Cotizador ]</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#cotizador" class="btn btn-sm btn-primary" data-i18n="nav.cta">[ Iniciar Proyecto ]</a>
+                <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span class="toggle-line"></span>
+                    <span class="toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu-drawer" aria-hidden="true">
+        <div class="mobile-menu-content">
+            <nav class="nav-mobile" aria-label="Navegación móvil">
+                <ul>
+                    <li><a href="#inicio" class="mobile-nav-link" data-i18n="nav.start">[ Inicio ]</a></li>
+                    <li><a href="#servicios" class="mobile-nav-link" data-i18n="nav.services">[ Servicios ]</a></li>
+                    <li><a href="#proceso" class="mobile-nav-link" data-i18n="nav.process">[ Proceso ]</a></li>
+                    <li><a href="#cotizador" class="mobile-nav-link" data-i18n="nav.configurator">[ Cotizador ]</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-footer">
+                <a href="#cotizador" class="btn btn-primary btn-block mobile-nav-link" data-i18n="nav.cta">[ Iniciar
+                    Proyecto ]</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+
+        <!-- Hero Section -->
+        <section id="inicio" class="section-hero">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span data-i18n="hero.title1">Automatizamos y digitalizamos</span><br>
+                        <span class="highlight-text" data-i18n="hero.title2">negocios en Cancún con IA.</span>
+                    </h1>
+                    <p class="hero-description" data-i18n="hero.description">
+                        Desarrollamos páginas web, aplicaciones y sistemas con inteligencia artificial para ayudar a
+                        crecer a tu negocio.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#cotizador" class="btn btn-primary" data-i18n="hero.cta_primary">[ Cotizar Proyecto
+                            ]</a>
+                        <a href="#servicios" class="btn btn-secondary" data-i18n="hero.cta_secondary">[ Ver Servicios
+                            ]</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="section-services">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">[ 01 ]</span> <span
+                        data-i18n="services.title">Servicios</span></h2>
+                <p class="section-subtitle" data-i18n="services.subtitle">Ofrecemos soluciones tecnológicas a la medida
+                    de tu empresa.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-card-brackets">
+                        <span class="tl">[</span><span class="tr">]</span>
+                        <span class="bl">[</span><span class="br">]</span>
+                    </div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-name" data-i18n="services.web.title">Desarrollo Web</h3>
+                    <p class="service-desc" data-i18n="services.web.desc">Páginas web rápidas, modernas y adaptadas a
+                        cualquier dispositivo con código de calidad.</p>
+                    <ul class="service-tags">
+                        <li>React / Next.js</li>
+                        <li>Vanilla JS</li>
+                        <li>Rendimiento</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-card-brackets">
+                        <span class="tl">[</span><span class="tr">]</span>
+                        <span class="bl">[</span><span class="br">]</span>
+                    </div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-name" data-i18n="services.ia.title">Automatización e IA</h3>
+                    <p class="service-desc" data-i18n="services.ia.desc">Conectamos herramientas de inteligencia
+                        artificial y automatizamos tareas repetitivas en tu negocio.</p>
+                    <ul class="service-tags">
+                        <li>Integración de Modelos</li>
+                        <li>Automatización de Procesos</li>
+                        <li>Sistemas Inteligentes</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-card-brackets">
+                        <span class="tl">[</span><span class="tr">]</span>
+                        <span class="bl">[</span><span class="br">]</span>
+                    </div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-name" data-i18n="services.strategy.title">Estrategia Digital</h3>
+                    <p class="service-desc" data-i18n="services.strategy.desc">Analizamos tu sitio actual y creamos un
+                        plan para mejorar tus ventas y visitas en buscadores.</p>
+                    <ul class="service-tags">
+                        <li>SEO Técnico</li>
+                        <li>Conversiones</li>
+                        <li>Análisis de Producto</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-card-brackets">
+                        <span class="tl">[</span><span class="tr">]</span>
+                        <span class="bl">[</span><span class="br">]</span>
+                    </div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-name" data-i18n="services.branding.title">Diseño y Branding</h3>
+                    <p class="service-desc" data-i18n="services.branding.desc">Diseñamos logotipos, identidad visual y
+                        la experiencia de usuario para tu marca.</p>
+                    <ul class="service-tags">
+                        <li>Diseño UI/UX</li>
+                        <li>Identidad Visual</li>
+                        <li>Sistemas de Diseño</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="proceso" class="section-process">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">[ 02 ]</span> <span data-i18n="process.title">El
+                        Proceso</span></h2>
+                <p class="section-subtitle" data-i18n="process.subtitle">Nuestra metodología de trabajo paso a paso.</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-step active" data-step="1">
+                    <div class="step-header">
+                        <span class="step-num">01</span>
+                        <h3 class="step-title" data-i18n="process.s1.title">Análisis</h3>
+                        <span class="step-icon">➔</span>
+                    </div>
+                    <div class="step-body">
+                        <p data-i18n="process.s1.desc">Revisamos tu situación actual, tus necesidades y los objetivos de
+                            tu proyecto.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-step="2">
+                    <div class="step-header">
+                        <span class="step-num">02</span>
+                        <h3 class="step-title" data-i18n="process.s2.title">Diseño</h3>
+                        <span class="step-icon">➔</span>
+                    </div>
+                    <div class="step-body">
+                        <p data-i18n="process.s2.desc">Creamos la estructura visual, la experiencia de usuario y
+                            definimos el estilo de tu marca.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-step="3">
+                    <div class="step-header">
+                        <span class="step-num">03</span>
+                        <h3 class="step-title" data-i18n="process.s3.title">Desarrollo</h3>
+                        <span class="step-icon">➔</span>
+                    </div>
+                    <div class="step-body">
+                        <p data-i18n="process.s3.desc">Programamos el sitio o sistema usando tecnología moderna,
+                            integrando IA si tu proyecto lo requiere.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-step="4">
+                    <div class="step-header">
+                        <span class="step-num">04</span>
+                        <h3 class="step-title" data-i18n="process.s4.title">Entrega</h3>
+                        <span class="step-icon">➔</span>
+                    </div>
+                    <div class="step-body">
+                        <p data-i18n="process.s4.desc">Hacemos pruebas finales, optimizamos la velocidad y publicamos el
+                            proyecto para que empiece a funcionar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Project Configurator / Budget Calculator -->
+        <section id="cotizador" class="section-configurator">
+            <div class="section-header">
+                <h2 class="section-title"><span class="section-number">[ 03 ]</span> <span
+                        data-i18n="configurator.title">Configurar Proyecto</span></h2>
+                <p class="section-subtitle" data-i18n="configurator.subtitle">Elige los servicios que necesitas y tu
+                    presupuesto para estimar tu proyecto.</p>
+            </div>
+
+            <div class="configurator-container">
+                <!-- Tag Options Panel -->
+                <div class="configurator-panel">
+                    <div class="configurator-group">
+                        <label class="group-label" data-i18n="configurator.services_label">1. Selecciona los servicios
+                            que requieres:</label>
+                        <div class="tags-grid" id="services-tags-container">
+                            <button type="button" class="tag-btn" data-service="web">
+                                <span class="tag-status"></span>
+                                <span data-i18n="services.web.title">Desarrollo Web</span>
+                            </button>
+                            <button type="button" class="tag-btn" data-service="ia">
+                                <span class="tag-status"></span>
+                                <span data-i18n="services.ia.title">Automatización e IA</span>
+                            </button>
+                            <button type="button" class="tag-btn" data-service="strategy">
+                                <span class="tag-status"></span>
+                                <span data-i18n="services.strategy.title">Estrategia Digital</span>
+                            </button>
+                            <button type="button" class="tag-btn" data-service="branding">
+                                <span class="tag-status"></span>
+                                <span data-i18n="services.branding.title">Diseño y Branding</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="configurator-group">
+                        <label class="group-label" data-i18n="configurator.budget_label">2. Rango de presupuesto
+                            estimado (MXN):</label>
+                        <div class="tags-grid" id="budget-tags-container">
+                            <button type="button" class="tag-btn tag-btn-radio" data-budget="low">
+                                <span class="tag-status"></span>
+                                <span>Menos de $5,000 MXN</span>
+                            </button>
+                            <button type="button" class="tag-btn tag-btn-radio" data-budget="mid">
+                                <span class="tag-status"></span>
+                                <span>$5,000 - $15,000 MXN</span>
+                            </button>
+                            <button type="button" class="tag-btn tag-btn-radio" data-budget="high">
+                                <span class="tag-status"></span>
+                                <span>$15,000 - $30,000 MXN</span>
+                            </button>
+                            <button type="button" class="tag-btn tag-btn-radio" data-budget="max">
+                                <span class="tag-status"></span>
+                                <span>$30,000+ MXN</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form & Summary Box -->
+                <div class="configurator-summary-panel">
+                    <div class="summary-box">
+                        <h3 class="summary-title" data-i18n="configurator.summary_title">Resumen de Configuración</h3>
+
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span data-i18n="configurator.summary_selected_services">Servicios:</span>
+                                <span id="summary-services-list" class="summary-value"
+                                    data-i18n="configurator.no_services">Ninguno seleccionado</span>
+                            </div>
+                            <div class="summary-row">
+                                <span data-i18n="configurator.summary_est_budget">Rango Presupuesto:</span>
+                                <span id="summary-budget-value" class="summary-value"
+                                    data-i18n="configurator.no_budget">No seleccionado</span>
+                            </div>
+                        </div>
+
+                        <!-- Lead Capture Form -->
+                        <form id="project-form" class="project-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name" class="form-label" data-i18n="configurator.form_name">Nombre
+                                    Completo</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Nombre completo"
+                                    required>
+                                <span class="form-error-msg" id="name-error" data-i18n="configurator.form_name_error">El
+                                    nombre es requerido</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" class="form-label" data-i18n="configurator.form_email">Email de
+                                    Contacto</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="correo@empresa.com"
+                                    required>
+                                <span class="form-error-msg" id="email-error"
+                                    data-i18n="configurator.form_email_error">Ingresa un correo electrónico
+                                    válido</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span data-i18n="configurator.form_submit">[ Enviar Solicitud ]</span>
+                            </button>
+                        </form>
+
+                        <!-- Success Screen (Hidden initially) -->
+                        <div class="configurator-success-screen" id="success-screen" aria-hidden="true">
+                            <div class="success-icon">
+                                <span>[ ✓ ]</span>
+                            </div>
+                            <h3 class="success-title" data-i18n="configurator.success_title">¡Solicitud Enviada!</h3>
+                            <p class="success-desc" data-i18n="configurator.success_desc">Recibimos tus datos. Nos
+                                pondremos en contacto contigo en menos de 12 horas para revisar tu proyecto.</p>
+                            <button type="button" class="btn btn-secondary btn-block" id="success-reset-btn"
+                                data-i18n="configurator.success_reset">[ Configurar Nuevo Proyecto ]</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer with Language Selector -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo-link">
+                    <span class="logo-brackets">[</span><span class="logo-text">hzm</span><span
+                        class="logo-brackets">]</span>
+                </a>
+                <p class="footer-tagline" data-i18n="footer.tagline">Analizamos, Estrategia, Implementamos.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title" data-i18n="footer.explore">Explorar</h4>
+                <ul>
+                    <li><a href="#inicio" data-i18n="nav.start">Inicio</a></li>
+                    <li><a href="#servicios" data-i18n="nav.services">Servicios</a></li>
+                    <li><a href="#proceso" data-i18n="nav.process">Proceso</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4 class="footer-title" data-i18n="footer.connect">Conectar</h4>
+                <div class="social-grid">
+                    <a href="https://instagram.com/hzmagency" target="_blank" rel="noopener noreferrer"
+                        class="social-link" aria-label="Instagram">INSTAGRAM</a>
+                    <a href="https://tiktok.com/@hzmagency" target="_blank" rel="noopener noreferrer"
+                        class="social-link" aria-label="TikTok">TIKTOK</a>
+                    <a href="https://x.com/hzmagency" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="X (Twitter)">X / TWITTER</a>
+                </div>
+            </div>
+
+            <div class="footer-lang-selector-wrapper">
+                <h4 class="footer-title" data-i18n="footer.language">Idioma / Language</h4>
+                <div class="lang-selector">
+                    <button type="button" class="lang-btn active" id="lang-es"
+                        aria-label="Cambiar a Español">ES</button>
+                    <span class="lang-divider">/</span>
+                    <button type="button" class="lang-btn" id="lang-en" aria-label="Switch to English">EN</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 HZM. <span data-i18n="footer.rights">Todos los derechos reservados.</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Link Logic Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
